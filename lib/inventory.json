@@ -1,0 +1,22 @@
+{
+    "8cfb003f-eb2f-4369-8ad3-9571bf72efc2": {
+      "title": "2002 Pierce Enforcer Engine 1500",
+      "description": "Well-maintained fire truck with pump...",
+      "price": 59900
+    },
+    "40705dfd-6d7e-42ee-b8d4-73b3891fb3d0": {
+      "title": "2001 Pierce Dash 100 Aerial",
+      "description": "Reliable aerial truck, low mileage for its age.",
+      "price": 130000
+    },
+    "12345678-1234-1234-1234-123456789abc": {
+      "title": "Sample 1",
+      "description": "Sample 1 Description",
+      "price": 1000000
+    },
+    "12345678-1234-1234-1234-123456789abd": {
+        "title": "Sample 2",
+        "description": "Sample 2 Description",
+        "price": 20
+      }
+  }
