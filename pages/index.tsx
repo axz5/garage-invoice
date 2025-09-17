@@ -54,7 +54,7 @@ export default function Home() {
         <form onSubmit={handleSubmit} className={styles.form}>
           <input
             type="text"
-            placeholder="Paste Garage truck listing URL..."
+            placeholder="Paste Garage listing URL..."
             value={url}
             onChange={(e) => setUrl(e.target.value)}
             className={styles.input}

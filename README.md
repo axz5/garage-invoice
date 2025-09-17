@@ -1,6 +1,6 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
 
-A mock application that generates professional PDF invoices for [shopgarage.com](https://www.shopgarage.com) fire truck listings.  
+A mock application that generates professional PDF invoices for [shopgarage.com](https://www.shopgarage.com) item listings.  
 Users can paste a Garage listing URL and generate an invoice that can be previewed in the browser or downloaded directly.
 
 ## Getting Started

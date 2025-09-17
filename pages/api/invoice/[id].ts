@@ -11,7 +11,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     return;
   }
 
-  // Lookup truck from mock JSON
+  // lookup item from mock JSON
   const item = (inventory as Record<string, { title: string; description: string; price: number }>)[id];
 
   if (!item) {
@@ -19,7 +19,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     return;
   }
 
-  // Generate sequential invoice number
+  // generate sequential invoice number
   const invoiceNumber = getNextInvoiceNumber();
 
   const data = {
